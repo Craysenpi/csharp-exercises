@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../Activity3/Activity3.csproj" Id="036a41bf-f4d9-4191-a751-f96ff899f16a" />
+  <Project Path="../Activity4/Activity4.csproj" Id="59d35f18-e369-4b28-bbe3-e3be22ca4397" />
+  <Project Path="../Activity5/Activity5.csproj" Id="2b15ca50-502e-406a-a29e-ec4316bc754f" />
+  <Project Path="../ConsoleApp1/Activity2.csproj" Id="61b5a225-2538-4c32-a438-bbddfd1d3eea" />
+  <Project Path="Activity1.csproj" />
+</Solution>
